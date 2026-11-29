@@ -69,6 +69,7 @@ Each project is self-contained and has:
 | 2026-11-26 | [Release Notes Generator](projects/2026-11-26-release-notes-generator): Group conventional commits into user-facing release notes with an LLM polish | conventional-commit parsing, semver inference, guarded LLM rewrite | Product | TypeScript |
 | 2026-11-27 | [Sales Call Summarizer](projects/2026-11-27-sales-call-summarizer): Extracts MEDDIC from sales calls with verified quotes and scores deal health | LLM structured extraction with evidence verification, weighted health scoring | Business Development | Python |
 | 2026-11-28 | [Dock Door Scheduler](projects/2026-11-28-dock-scheduling): Assigns truck appointments to dock doors to cut yard wait and detention | greedy construction + local search | Supply Chain | Python |
+| 2026-11-29 | [RAG Chunking Benchmark](projects/2026-11-29-rag-chunking-benchmark): Fixed, sentence and heading chunking scored on recall@k with labeled questions | BM25 retrieval evaluation, recall@k and MRR | AI Engineering | Python |
 <!-- INDEX:END -->
 
 ## How projects are published
