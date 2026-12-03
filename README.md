@@ -73,6 +73,7 @@ Each project is self-contained and has:
 | 2026-11-30 | [Hardware Refresh Planner](projects/2026-11-30-hardware-refresh-planner): Server lifecycle and TCO model that picks which cohorts to refresh under budget | TCO/NPV model + knapsack DP + wait-for-next-gen option | Data Center Ops | Python |
 | 2026-12-01 | [Bandit Experiments](projects/2026-12-01-bandit-experiments): Epsilon-greedy, UCB1 and Thompson sampling vs an A/B test, compared on regret | multi-armed bandits + Monte Carlo simulation | Product | TypeScript |
 | 2026-12-02 | [Discount Approval Agent](projects/2026-12-02-discount-approval-agent): Deal desk agent: policy rules, escalation, win-rate model, checked LLM memo | rules engine + logistic regression + grounded LLM memo | Business Development | Python |
+| 2026-12-03 | [KPI Narrator](projects/2026-12-03-kpi-narrator): KPI table to executive summary: variance analysis, LLM narrative, number checks | price-volume-mix variance + LLM narrative with faithfulness check | Operations | Python |
 <!-- INDEX:END -->
 
 ## How projects are published
